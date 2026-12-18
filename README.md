@@ -160,19 +160,18 @@ $$R_A=7.2k\Omega$$
 11. Tabulate the observed readings.
 
 ## TABULATION:
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/dd200a66-115c-4447-91c6-4d821e88a53d" />
 
-### ASTABLE MULTIVIBRATOR:
-
-| Waveform | Amplitude (V) | TH (ms) | TL (ms) | Time Period (ms) | Frequency (Hz) |
-|---|---|---|---|---|---|
-| Output Waveform | | | | | |
-| Capacitor Waveform | | | | | |
 
 ---
 ## PRACTICAL GRAPH :
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/ed1267b4-8643-45e6-abd4-da9e767dd3ea" />
+
 
 ---
 ### SIMULATION OUTPUT AND GRAPH USING LT SPICE
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/f7ae4ce4-eb2b-430c-beb6-a820672013b7" />
+
 ## RESULT:
 Thus the Astable  multivibrator is designed using 555 Timer.
 
